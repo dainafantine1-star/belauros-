@@ -1,11 +1,21 @@
-# Casa Baluarte
+# AMA Proteção Veicular
 
-Prévia institucional independente para a Casa Baluarte, em Salvador.
+Site responsivo com apresentação, benefícios, atendimento, opções de proteção, sobre a AMA, dúvidas frequentes e cotação via WhatsApp.
 
-Recursos: transição suave na abertura, ambientes interativos, seletor de eventos, galeria ampliável, navegação por teclado e formulário encaminhado ao WhatsApp oficial.
+## Executar
 
-Execute `npm run build` para gerar `dist/`.
+Abra `index.html` ou sirva a pasta com um servidor HTTP local.
 
-Marca: perfil oficial @casa.baluarte. Fotografias: acervo publicado no Projeto Noivinha (2020–2021), com crédito no rodapé. Confirme o acervo atualizado e os detalhes comerciais com a equipe antes de lançamento público.
+## Build
 
-Inclui tabela de locação, condições comerciais e proposta em PDF. O projeto pode ser publicado na Vercel com o comando `npm run build` e diretório de saída `dist`.
+```sh
+npm run build
+```
+
+A saída é gerada em `dist/`, sem dependências. Configuração da Vercel incluída.
+
+## Conteúdo
+
+Contato de cotação: https://wa.me/559282624444
+Perfil: https://www.instagram.com/ama.protecao/
+Veículos e atendente são imagens ilustrativas geradas para a página. Valores e condições devem ser consultados com a equipe.
